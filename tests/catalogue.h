@@ -44,5 +44,6 @@ static const struct catalogue_entry catalogue[] = {
   { "Element", "Element", "atelier-element", "Element green, white", "White pinwheel arcs on green knit" },
   { "NetNewsWire", "NetNewsWire", "atelier-netnewswire", "Sky blue, white, sunny yellow", "Little satellites on sky-blue knit" },
   { "Readest", "Readest", "atelier-readest", "Book brown, cream, amber, orange", "Open books with ribbon bookmarks" },
+  { "Rex", "Rex", "atelier-rex", "Orchid, blush, plum, orange", "Little dinosaur heads on orchid knit" },
 };
 enum { CATALOGUE_COUNT = sizeof catalogue / sizeof catalogue[0] };

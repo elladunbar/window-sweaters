@@ -197,6 +197,10 @@ static const struct collection_chart k_collection[] = {
       "aa.....aa...", "aaaa.aaaa...", "abba.abba...",
       "abba.abba...", "aaaaaaaaa...", "....c......." },
     { 0xfff7ebc0u, 0xffc98a3cu, 0xffd0742eu } },
+  { "atelier-rex", {
+      "...aaaa.....", "aaaaaaaa....", ".aabaaaaa...",
+      "aaaaabbb....", ".aaaa.......", "..........c." },
+    { 0xfffbe8e4u, 0xff4a2470u, 0xfff58a2cu } },
   { "braid", {
       "abb........a", "a.bb......aa", "...bb....aaa",
       "....bb..aaa.", ".....bbaaa..", "......bba...",

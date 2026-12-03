@@ -63,6 +63,7 @@ static const struct app_rule k_collection[] = {
   { "Element", 0xff0b9e79u, "atelier-element" },
   { "NetNewsWire", 0xff2c6fdcu, "atelier-netnewswire" },
   { "Readest", 0xff6e3526u, "atelier-readest" },
+  { "Rex", 0xffa953c9u, "atelier-rex" },
 };
 
 static const char* k_default_conf =
@@ -77,7 +78,7 @@ static const char* k_default_conf =
   "#\n"
   "# Edit, then restart Window Sweaters to load your changes.\n"
   "\n"
-  "# 42 apps already have their own yarn and chart; see docs/COLLECTION.md.\n"
+  "# 43 apps already have their own yarn and chart; see docs/COLLECTION.md.\n"
   "# Uncomment to customize:\n"
   "# Claude = #D58561 atelier-claude\n";
 
